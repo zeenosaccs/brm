@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build Renovate Manage | Construction • Renovations • Project Management</title>
+  <meta name="description" content="Build Renovate Manage (BRM) — Premium builds, renovations, and project management with clear timelines and quality finishes." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="grid"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="mark">BRM</span>
+        <span class="brand-text">
+          <span class="brand-title">BUILD RENOVATE MANAGE</span>
+          <span class="brand-sub">Construction • Renovations • Project Management</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="pill" href="#contact">Get a Quote</a>
+        <a class="btn" href="#projects"><span class="glow" aria-hidden="true"></span>View Work</a>
+
+        <!-- ✅ Side menu toggle -->
+        <button class="burger" id="menuBtn" aria-label="Open menu" aria-controls="sideMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ✅ Side menu overlay -->
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+  <!-- ✅ Side menu (drawer) -->
+  <aside class="sidemenu" id="sideMenu" aria-hidden="true">
+    <div class="sm-head">
+      <div class="sm-brand">
+        <div class="sm-mark">BRM</div>
+        <div>
+          <div class="sm-title">Build Renovate Manage</div>
+          <div class="sm-sub">Gold • Black • Premium</div>
+        </div>
+      </div>
+
+      <button class="sm-close" id="menuClose" aria-label="Close menu">✕</button>
+    </div>
+
+    <nav class="sm-nav" aria-label="Side navigation">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="sm-cta">
+      <a class="btn wide" href="#contact"><span class="glow" aria-hidden="true"></span>Request a Quote</a>
+      <a class="btn wide ghost" href="#projects">See Projects</a>
+
+      <div class="sm-mini">
+        <div class="sm-chip">Fast Quotes</div>
+        <div class="sm-chip">Clear Timelines</div>
+        <div class="sm-chip">Quality Finishes</div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <div class="kicker">
+            <span class="dot"></span>
+            <span>Fast quotes • Clear timelines • Quality finishes</span>
+          </div>
+
+          <h1>Premium builds & renovations — managed <span class="accent">properly.</span></h1>
+
+          <p class="lead">
+            BRM delivers construction, refurbishments and project management with transparent pricing,
+            consistent communication, and tidy workmanship.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn" href="#contact"><span class="glow" aria-hidden="true"></span>Request a Quote</a>
+            <a class="btn ghost" href="#services">Explore Services</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-big">End-to-end</div>
+              <div class="stat-small">Design → Build → Manage</div>
+            </div>
+            <div class="stat">
+              <div class="stat-big">On-site tidy</div>
+              <div class="stat-small">Respectful & organised</div>
+            </div>
+            <div class="stat">
+              <div class="stat-big">Clear updates</div>
+              <div class="stat-small">Weekly progress check-ins</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal" data-reveal-delay="120">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="mini">Quick Estimate</div>
+                <h3>Tell us what you need</h3>
+              </div>
+              <div class="pulse" aria-hidden="true"></div>
+            </div>
+
+            <form class="form" id="quickQuote">
+              <label>
+                <span>Project type</span>
+                <select name="type" required>
+                  <option value="" selected>Select…</option>
+                  <option>Extension</option>
+                  <option>Full renovation</option>
+                  <option>Kitchen / Bathroom</option>
+                  <option>Loft conversion</option>
+                  <option>Project management only</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <label>
+                <span>Budget range</span>
+                <select name="budget" required>
+                  <option value="" selected>Select…</option>
+                  <option>£5k–£15k</option>
+                  <option>£15k–£35k</option>
+                  <option>£35k–£75k</option>
+                  <option>£75k+</option>
+                </select>
+              </label>
+
+              <label>
+                <span>Postcode</span>
+                <input name="postcode" required type="text" placeholder="e.g. E1, RM10, EN9" />
+              </label>
+
+              <label>
+                <span>Brief description</span>
+                <textarea name="desc" rows="4" placeholder="What work needs doing?"></textarea>
+              </label>
+
+              <button class="btn wide" type="submit"><span class="glow" aria-hidden="true"></span>Get a fast callback</button>
+              <p class="tiny">Opens your email app (we can add a proper backend form later).</p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="track">
+          <span>EXTENSIONS</span><span>RENOVATIONS</span><span>PROJECT MANAGEMENT</span><span>REFURBISHMENTS</span>
+          <span>EXTENSIONS</span><span>RENOVATIONS</span><span>PROJECT MANAGEMENT</span><span>REFURBISHMENTS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="head reveal">
+          <h2>Services</h2>
+          <p>Whatever stage you’re at, BRM can deliver — from planning to completion.</p>
+        </div>
+
+        <div class="cards">
+          <article class="svc reveal">
+            <div class="svc-icon">🏗️</div>
+            <h3>Extensions</h3>
+            <p>Rear/side extensions with solid structure, clean finishes, and clear timelines.</p>
+            <ul>
+              <li>Groundworks + structural</li>
+              <li>Roofing + insulation</li>
+              <li>Plaster + decorating</li>
+            </ul>
+          </article>
+
+          <article class="svc reveal" data-reveal-delay="90">
+            <div class="svc-icon">🛠️</div>
+            <h3>Renovations</h3>
+            <p>Full refurbishments, strip-outs, repairs, and upgrades delivered professionally.</p>
+            <ul>
+              <li>Wall removal / RSJs</li>
+              <li>Plumbing + electrics</li>
+              <li>Flooring + joinery</li>
+            </ul>
+          </article>
+
+          <article class="svc reveal" data-reveal-delay="160">
+            <div class="svc-icon">📋</div>
+            <h3>Project Management</h3>
+            <p>We coordinate trades, schedules, quality checks, and budgets so you don’t have to.</p>
+            <ul>
+              <li>Programme planning</li>
+              <li>Site management</li>
+              <li>Weekly updates</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="head reveal">
+          <h2>Recent projects</h2>
+          <p>Click a project for a quick overview.</p>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="head reveal">
+          <h2>How we work</h2>
+          <p>A simple process that keeps your project on track.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-no">01</div>
+            <h3>Site visit & scope</h3>
+            <p>We assess the job, confirm requirements, and discuss your ideal finish.</p>
+          </div>
+          <div class="step reveal" data-reveal-delay="80">
+            <div class="step-no">02</div>
+            <h3>Quote & programme</h3>
+            <p>Clear quote, timeline, and stages — no confusion and no surprises.</p>
+          </div>
+          <div class="step reveal" data-reveal-delay="160">
+            <div class="step-no">03</div>
+            <h3>Build & manage</h3>
+            <p>Quality control, tidy site, and consistent updates throughout the project.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section alt" id="pricing">
+      <div class="container">
+        <div class="head reveal">
+          <h2>Pricing</h2>
+          <p>Simple options. Final price depends on scope, access and materials.</p>
+        </div>
+
+        <div class="pricing">
+          <div class="price-card reveal">
+            <div class="tag">Starter</div>
+            <h3>Small Works</h3>
+            <p class="price">From £500</p>
+            <ul>
+              <li>Repairs / patch work</li>
+              <li>Minor refurb tasks</li>
+              <li>Fast turnaround</li>
+            </ul>
+            <a class="btn wide ghost" href="#contact">Ask availability</a>
+          </div>
+
+          <div class="price-card featured reveal" data-reveal-delay="90">
+            <div class="tag gold">Most popular</div>
+            <h3>Renovation</h3>
+            <p class="price">From £5,000</p>
+            <ul>
+              <li>Room refurb / upgrades</li>
+              <li>Kitchen / bathroom</li>
+              <li>Clear timeline</li>
+            </ul>
+            <a class="btn wide" href="#contact"><span class="glow" aria-hidden="true"></span>Get a quote</a>
+          </div>
+
+          <div class="price-card reveal" data-reveal-delay="160">
+            <div class="tag">Pro</div>
+            <h3>Extensions</h3>
+            <p class="price">From £25,000</p>
+            <ul>
+              <li>Structure + finishing</li>
+              <li>Trade coordination</li>
+              <li>Weekly updates</li>
+            </ul>
+            <a class="btn wide ghost" href="#contact">Discuss your build</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <h2>Contact BRM</h2>
+          <div class="contact-lines">
+            <div class="line"><span class="label">Email</span><span class="value"><a href="mailto:info@buildrenovatemanage.co.uk">info@buildrenovatemanage.co.uk</a></span></div>
+            <div class="line"><span class="label">Phone</span><span class="value"><a href="tel:+447000000000">+44 7000 000000</a></span></div>
+            <div class="line"><span class="label">Area</span><span class="value">London • Essex • Surrounding areas</span></div>
+          </div>
+        </div>
+
+        <div class="contact-form reveal" data-reveal-delay="120">
+          <div class="panel">
+            <h3>Request a quote</h3>
+            <p class="tiny">Opens your email app (mailto). Backend form can be added later.</p>
+
+            <form id="enquiryForm" class="form">
+              <label><span>Name</span><input required name="name" type="text" placeholder="Your name"></label>
+              <label><span>Email</span><input required name="email" type="email" placeholder="you@email.com"></label>
+              <label><span>Phone</span><input required name="phone" type="tel" placeholder="07..."></label>
+              <label><span>Project details</span><textarea name="message" rows="5" placeholder="What work needs doing? Postcode? Budget range?"></textarea></label>
+              <button class="btn wide" type="submit"><span class="glow" aria-hidden="true"></span>Send request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div><strong>BUILD RENOVATE MANAGE</strong><div class="tiny">Construction • Renovations • Project Management</div></div>
+        <div class="footer-links">
+          <a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project modal -->
+    <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Project details">
+      <div class="modal-backdrop" id="modalClose"></div>
+      <div class="modal-card" role="document">
+        <button class="modal-x" id="modalX" aria-label="Close">✕</button>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+  <script src="./style.js"></script>
+</body>
+</html>
